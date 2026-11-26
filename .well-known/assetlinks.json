@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "uk.co.yjerv.springcalc",
+      "sha256_cert_fingerprints": [
+        "F9:AB:B4:6A:EA:68:DE:80:33:20:B2:B7:AF:16:8A:DB:24:75:0E:CF:7C:C5:DA:DB:E3:FA:57:EA:21:E4:BC:21"
+      ]
+    }
+  }
+]
